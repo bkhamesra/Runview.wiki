@@ -2,10 +2,12 @@
 Welcome to the Runview wiki!
 
 ### About RunView 
- The main purpose of these scripts is to analyse the data produces from ongoing and completed numerical relativity simulations. 
+ The main purpose of these scripts is to provide tools to analyse the data produced from ongoing and completed numerical relativity simulations and present them as a visually understandable summary in form of HTML pages/Jupyter notebooks. 
 
-### Current Versions 
- This is a development version which currently works only for Binary Black Hole simulations. 
+### Current and Upcoming Versions 
+ Runview-v1 - This is a initial version which currently works only for Binary Black Hole simulations developed using GT-Maya code. It can be easily adopted to Einstein Toolkit or ET-based codes. 
+
+ Runview-v2 - This version will aim to extending the scope of Runview from Binary Black holes to any compact object simulations (Stating, Rotating or Boosted Star/Black hole, Binary black holes, Binary Neutron star, Neutron star-Black holes etc). A lot of new functionalities will also be added including checking status of ongoing simulations, construction of gravitational waveform templates for LIGO and performing match calculations. 
 
 ### Features 
  The current versions can stitch all the important data from multiple outputs of a BBH simulation and compile them under a single directory. Further, it then analyses the data about trajectories, Psi4, Momentum, Angular Momentum and Energy, Runstats and Spins of BH and compiles the results into a webpage. It can also identify the different regions like merger phase, quasi normal modes and peak of amplitude. 
@@ -33,15 +35,7 @@ To create the webpages from a simulation with multiple outputs -
 *  -pd, --puncture_dynamics : Creates the necessary plots for puncture dynamics project. Usage: --puncture_dynamics
 
 ### Things to do - 
-* Thorough testing and debugging on different platforms, with different BBH simulations (i.e. with multiple outputs).
-* capability to rsync the code and create the plots while simulation is running.
-* Include all the missing features of previous runview scripts. 
-* Create files - hnmass-spin
-* Add the following plots - mass, kicks, memory diagnostics, timer report, psi4 frequency plots
+* Add capability to rsync the code and create the plots while simulation is running.
+* Add the following plots - quasinormal modes, kicks, memory diagnostics, timer report, psi4 frequency plots
 * Add more info in metadata (like puncture masses, time of merger, ringdown, max amp etc)
-* Create Animations of trajectories, horizons etc and add to webpage. 
-* Improving the layout of webpage - add the css script. Add options to include movies. 
-* Merge the strain scripts. 
-* Extend to other systems. 
-* Shift from Matplotlib to Dash (or other alternate)
-* Comparing results of two or more simulations. 
+* Integrate Plotly version
